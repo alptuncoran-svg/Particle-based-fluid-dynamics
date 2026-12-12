@@ -1,2 +1,4 @@
 # Particle-based-fluid-dynamics
-using discrete particles instead of a continium to solve fluid dynamics
+using discrete particles instead of a continuum to solve fluid dynamics
+
+This all started as a challenge to myself. I primarily work in robotics, and most of the stuff I do is deterministic. However Navier-Stokes (especially when it comes to turbulence) is usually not able to be solved analytically which bugs me. The reason why it is hard to solve is due to the coupled non linear term, which is due to working in an Eulerian frame, which allows us represent the flow as a continuum. But a fluid is not a continuum, it is made up of discrete particles. So I figured if solving 1 particle analytically is easy, solving more particles should also be not too difficult. Turns out no, it is arguably harder. However the process I go through I think is useful from a pedagogical standpoint. I detail my process in the pdf
